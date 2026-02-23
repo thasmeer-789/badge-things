@@ -34,7 +34,7 @@ function Temp() {
         setList(prev => [...prev,item])
     }
 
-    const filteredList =list.filter(t => t.tsk.toLowerCase().includes(search.toLocaleLowerCase()))
+    const filteredList =list.filter(t => t.tsk.toLowerCase().includes(search.toLowerCase()))
 
   return (
   <>
